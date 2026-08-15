@@ -5,8 +5,16 @@
 # Site
 title: Slykm's Blog
 subtitle: Learning, Coding & Life
-description: 记录学习、技术与生活
+description: 记录编程、AI / Machine Learning、HPC、Linux、网络与 CTF 的学习笔记，也偶尔记录生活与思考
 keywords:
+  - 编程
+  - AI
+  - Machine Learning
+  - HPC
+  - Linux
+  - 网络
+  - CTF
+  - 学习笔记
 author: Slykm
 language: zh-CN
 timezone: Asia/Shanghai
